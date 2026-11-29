@@ -87,6 +87,7 @@ These guides live in this repo. Each claim in them links to its Apple source.
 ### Simulators
 
 - [Duo](https://www.producthunt.com/p/duo-9/duo-536) - Unofficial desktop and web fold simulator with its own SDK. It doesn't run iOS apps; for that, use Device Hub in Xcode 27.1, which can open, close, rotate and partially fold the device.
+- [devicehubctl](https://individuation.dev/projects/devicehubctl/) - Fold, unfold, rotate and tap the iPhone Duo simulator from the terminal, for scripts and CI.
 
 ## Articles
 
