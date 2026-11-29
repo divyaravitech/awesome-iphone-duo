@@ -98,6 +98,7 @@ These guides live in this repo. Each claim in them links to its Apple source.
 - [How to make your paywall iPhone Duo-ready](https://www.revenuecat.com/blog/engineering/paywalls-on-iphone-duo) - RevenueCat on paywall layout per posture and close-button placement.
 - [iPhone Duo has launched: What now for your app?](https://www.apadmi.com/insights/iphone-duo-what-now-for-your-app/) - An agency's guide to choosing how far to optimise.
 - [The race to build great iPhone Duo apps is about to begin](https://9to5mac.com/2026/09/10/the-race-to-build-great-iphone-duo-apps-is-about-to-begin/) - 9to5Mac on why custom toolbars and navigation will lag at launch.
+- [iPhone Duo screen sizes](https://individuation.dev/guides/iphone-duo-screen-sizes/) - Points, pixels, size classes per pose and hinge angles, measured on the iOS 27.1 simulator.
 
 ## Design
 
